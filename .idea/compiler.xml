@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="iris-banking-ai.main" target="21" />
+      <module name="iris-banking-ai.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="dev-bank-iris-orch" options="-parameters" />
+      <module name="dev-bank-iris-orch.main" options="-parameters" />
+      <module name="dev-bank-iris-orch.test" options="-parameters" />
+      <module name="dev-banks-tools" options="-parameters" />
+      <module name="dev-banks-tools.main" options="-parameters" />
+      <module name="dev-banks-tools.test" options="-parameters" />
+      <module name="iris-banking-ai.main" options="-parameters" />
+      <module name="iris-banking-ai.test" options="-parameters" />
+    </option>
+  </component>
+</project>
